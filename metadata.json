@@ -1,0 +1,7 @@
+{
+  "name": "Email Header Analyzer-Deep",
+  "description": "A professional-grade email header analysis tool designed for SOC analysts. It provides deep inspection of SPF, DKIM, DMARC, routing hops, spam scores, and AI-driven security recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
